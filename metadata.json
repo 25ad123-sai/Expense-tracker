@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger — Personal Expense Tracker",
+  "description": "A modern, mobile-first personal expense and budget tracker with interactive Recharts analytics, custom categories, recurring bills, CSV import/export, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
